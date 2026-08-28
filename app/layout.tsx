@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
 import React from "react";
 
@@ -13,10 +14,10 @@ export default function RootLayout({ children }: Readonly<{children:React.ReactN
       <body className="min-h-full flex flex-col">
         <header>student record</header>
         <nav>
-          <a href="/" >Home</a>
-          <a href="/about" >About</a>
-          <a href="/student" >students</a>
-          <a href="/contact" >Contact</a>
+          <Link href="/">Home</Link>
+          <Link href="/about">About</Link>
+          <Link href="/students">students</Link>
+          <Link href="/contact">Contact</Link>
           
         </nav>
         <main> {children}</main></body>
