@@ -8,4 +8,4 @@ export default function Loading() {
             <p>Please wait...</p>
         </div>
     );
-}
+} 
